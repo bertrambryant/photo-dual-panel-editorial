@@ -2,7 +2,7 @@
 
 [打开画风图鉴](gallery.html)，可按表现方式筛选，或搜索编号、名称和关键词。点海报放大，在大图中换样片、复制用于对话选画风的指令，或加入对比。选 2–3 种后，点「查看对比」即可并排查看。
 
-本目录收录各画风的 WebP 示例预览，供浏览和比较。[按编号查看全部画风的通用整图提示词](../references/styles.md)。标注「可直接复制的整图提示词」的示例链接适用于对应的原图。运行技能时以对应画风规范和当前用户图片为准。索引中标为版式参考的原尺寸 PNG 可用于复现对应提示词。预览图仅供浏览。标有「历史制作记录」的链接可用于复查示例的生成过程。
+本目录收录各画风的 WebP 示例预览，供浏览和比较。[按编号查看全部画风的通用整图提示词](../references/styles.md)。标注「可直接复制的整图提示词」的示例链接适用于对应的原图。「历史制作记录」用于查阅当时的分步骤生成方式。运行技能时以对应画风规范和当前用户图片为准。索引中标为版式参考的原尺寸 PNG 可用于复现对应提示词。预览图仅供浏览。D 盘项目中的全部原尺寸 PNG 收录在“示例原图档案”。
 
 ## 1. 等距微缩纸模
 
@@ -927,3 +927,25 @@
 上半等比取景，保留主礁、海雾、斜向浪线与主要倒影。下半主礁的峰顶略越相纸上沿，小礁、海雾与倒影留在内窗。纯黑约占下半 67%。 [可直接复制的整图提示词](black-field-instant-photo-breakout/sea-stack/sea-stack-prompt.md)。
 
 [对应原照](black-field-instant-photo-breakout/sea-stack/source-photo.jpg)用于上半取景和下半相纸生成。
+
+## 53. 瑞士荧光视觉档案
+
+[画风通用提示词](../references/styles/swiss-neon-visual-archive.md)。三张样片均为上下严格等高的 3:4 海报，上半直接取景于原彩照，下半以黑白摄影、荧光黄绿、观察框与粗黑体中文标题排成档案。整图提示词可与对应原照一起使用。实际成品由原照上半和生成的下半合成。
+
+### 街巷光序
+
+![街巷光序](swiss-neon-visual-archive/street-light-study.webp)
+
+上半保留过街行人、广告柱与斜向长影。下半用白色圆框围出行人与街面，左下护柱特写呼应右侧定位框。 [对应原照](swiss-neon-visual-archive/street-light-study/source-photo.jpg) · [可直接复制的整图提示词](swiss-neon-visual-archive/street-light-study/street-light-study-prompt.txt) · [下半实际生成指令](swiss-neon-visual-archive/street-light-study/imagegen-prompt.txt)
+
+### 街谷纵深
+
+![街谷纵深](swiss-neon-visual-archive/urban-canyon.webp)
+
+上半保留街道的收束透视、车流与楼影。下半圆框沿街轴组织连续路口，左下放大右侧定位框内的一排拱窗。 [对应原照](swiss-neon-visual-archive/urban-canyon/source-photo.jpg) · [可直接复制的整图提示词](swiss-neon-visual-archive/urban-canyon/urban-canyon-prompt.txt) · [下半实际生成指令](swiss-neon-visual-archive/urban-canyon/imagegen-prompt.txt)
+
+### 山野尺度
+
+![山野尺度](swiss-neon-visual-archive/landscape-scale.webp)
+
+上半同时保留中央山脊、林带、行人与木屋，最右侧峰顶随横向取景裁去。下半恢复更宽的景观视野，用木屋特写与山壁形成尺度对照。 [对应原照](swiss-neon-visual-archive/landscape-scale/source-photo.jpg) · [可直接复制的整图提示词](swiss-neon-visual-archive/landscape-scale/landscape-scale-prompt.txt) · [下半实际生成指令](swiss-neon-visual-archive/landscape-scale/imagegen-prompt.txt)
