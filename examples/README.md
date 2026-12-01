@@ -949,3 +949,377 @@
 ![山野尺度](swiss-neon-visual-archive/landscape-scale.webp)
 
 上半同时保留中央山脊、林带、行人与木屋，最右侧峰顶随横向取景裁去。下半恢复更宽的景观视野，用木屋特写与山壁形成尺度对照。 [对应原照](swiss-neon-visual-archive/landscape-scale/source-photo.jpg) · [可直接复制的整图提示词](swiss-neon-visual-archive/landscape-scale/landscape-scale-prompt.txt) · [下半实际生成指令](swiss-neon-visual-archive/landscape-scale/imagegen-prompt.txt)
+
+## 54. 霓虹海岸游戏主视觉
+
+[画风通用提示词](../references/styles/neon-coast-game-key-art.md)。三张海报均为 3:4 且上下等高，上半保留原照人物与关键道具，下半用半写实手绘色块、暖橙轮廓光、海岸都市背景与原创「NEON COAST」徽标。每张整图提示词均可与对应原照一起使用。
+
+### 红玫瑰肖像（手绘加强版）
+
+![红玫瑰肖像（手绘加强版）](neon-coast-game-key-art/rose.webp)
+
+上半保留风吹发丝、两只红手套和抱花姿态，向两侧延展林地。下半用块面重画脸、发束与外套，保留海岸晚霞和左下字标。 [对应原照](neon-coast-game-key-art/rose/source-photo.jpg) · [可直接复制的整图提示词](neon-coast-game-key-art/rose/poster-prompt.txt) · [实际生成指令与原尺寸参考](neon-coast-game-key-art/rose/generation-record.md)
+
+### 雪地双人
+
+![雪地双人](neon-coast-game-key-art/snow-duo.webp)
+
+上半保留一人俯身、一人双手扶帽及脚边小花，向右补足雪地。下半转绘到晚霞沙滩，保留两个姿势与衣饰区别。 [对应原照](neon-coast-game-key-art/snow-duo/source-photo.jpg) · [可直接复制的整图提示词](neon-coast-game-key-art/snow-duo/poster-prompt.txt) · [实际生成指令与原尺寸参考](neon-coast-game-key-art/snow-duo/generation-record.md)
+
+### 红外套俯拍
+
+![红外套俯拍](neon-coast-game-key-art/red-coat.webp)
+
+上半保留俯拍迈步、红外套、粉袋与纸盒，向两侧延展路面。下半画成临海步道，沿用俯拍角度和前后脚关系。 [对应原照](neon-coast-game-key-art/red-coat/source-photo.jpg) · [可直接复制的整图提示词](neon-coast-game-key-art/red-coat/poster-prompt.txt) · [实际生成指令与原尺寸参考](neon-coast-game-key-art/red-coat/generation-record.md)
+
+## 55. 留白几何纸拼贴
+
+[画风通用提示词](../references/styles/negative-space-geometric-paper-collage.md)。三张 3:4 海报均为上下等高对照，共用居中轴。上半保留原照中的主体，下半用暖白留白和少量几何色面转译轮廓与姿态。各作品的整图提示词可与对应原照一起使用。
+
+### 木构观景塔
+
+![木构观景塔](negative-space-geometric-paper-collage/timber-tower.webp)
+
+上半保留木塔与坡道，用低对比灰绿林地衬托。下半沿塔身折角对齐，保留观景层开口、三角入口与坡道方向。 [对应原照](negative-space-geometric-paper-collage/timber-tower/source-photo.jpg) · [可直接复制的整图提示词](negative-space-geometric-paper-collage/timber-tower/poster-prompt.txt) · [实际生成指令与原尺寸参考](negative-space-geometric-paper-collage/timber-tower/generation-record.md)
+
+### 林中 A 字小屋
+
+![林中 A 字小屋](negative-space-geometric-paper-collage/a-frame.webp)
+
+上半保留小屋、窗面与前方围炉，柔化两侧林地。下半沿屋脊尖点对齐，以纸白留出三角窗，将四把椅子概括为两个剪影。 [对应原照](negative-space-geometric-paper-collage/a-frame/source-photo.jpg) · [可直接复制的整图提示词](negative-space-geometric-paper-collage/a-frame/poster-prompt.txt) · [实际生成指令与原尺寸参考](negative-space-geometric-paper-collage/a-frame/generation-record.md)
+
+### 海边并步
+
+![海边并步](negative-space-geometric-paper-collage/coastal-stride.webp)
+
+上半保留海边两人及其步态，在左侧和下方延展海天与礁石。下半用砖红、奶油白和灰蓝色块保留围巾、裙摆及两人之间的留白。 [对应原照](negative-space-geometric-paper-collage/coastal-stride/source-photo.jpg) · [可直接复制的整图提示词](negative-space-geometric-paper-collage/coastal-stride/poster-prompt.txt) · [实际生成指令与原尺寸参考](negative-space-geometric-paper-collage/coastal-stride/generation-record.md)
+
+## 56. 奶油巨字微距叠合
+
+[画风通用提示词](../references/styles/cream-display-type-macro-overlay.md)。三张 3:4 海报均为上下等高对照。上半保留原照，下半使用取自原照的高饱和色底、实心暖白圆角巨字和偏右的同源微距主体，保留字形与摄影之间的前后遮挡。各作品的整图提示词可与对应原照一起使用。
+
+### POUR
+
+![POUR](cream-display-type-macro-overlay/pour.webp)
+
+上半保留完整橙壶与棚拍阴影。下半近摄拉丝壶盖和半透橙壳，壶肩挡住 O 的一部分，R 的斜笔叠到壶身前。 [对应原照](cream-display-type-macro-overlay/pour/source-photo.jpg) · [可直接复制的整图提示词](cream-display-type-macro-overlay/pour/poster-prompt.txt) · [实际生成指令与原尺寸参考](cream-display-type-macro-overlay/pour/generation-record.md)
+
+### BITE
+
+![BITE](cream-display-type-macro-overlay/bite.webp)
+
+上半保留红色咖啡杯、纸杯蛋糕和餐具。下半用格纹餐巾提取的青绿色衬托裱花与蛋糕纹理，E 的下横笔压在盘沿前。 [对应原照](cream-display-type-macro-overlay/bite/source-photo.jpg) · [可直接复制的整图提示词](cream-display-type-macro-overlay/bite/poster-prompt.txt) · [实际生成指令与原尺寸参考](cream-display-type-macro-overlay/bite/generation-record.md)
+
+### ZEST
+
+![ZEST](cream-display-type-macro-overlay/zest.webp)
+
+上半保留橙片冰饮、叶形杯垫与圆桌弧边。下半以绿底衬托橙片、冰块和饮品分层，杯口挡住 E，T 的横笔叠在杯身前。 [对应原照](cream-display-type-macro-overlay/zest/source-photo.jpg) · [可直接复制的整图提示词](cream-display-type-macro-overlay/zest/poster-prompt.txt) · [实际生成指令与原尺寸参考](cream-display-type-macro-overlay/zest/generation-record.md)
+
+## 57. 赭线冷调摄影拼贴
+
+[画风通用提示词](../references/styles/rust-line-cool-photo-collage.md)。三张均为 3:4 单幅海报，两组同源冷灰裁片在连续灰白纸上错位展开，由一笔赭红线贯穿。每张均由对应原照和下列提示词一次生成，提示词可直接复制使用。
+
+### 雾中坡地
+
+![雾中坡地](rust-line-cool-photo-collage/mist-slope.webp)
+
+上部取雾中峭壁和飞鸟，下部取草坡上的海鹦。赭红线在大片灰白纸面上回环，再穿过草坡边缘。 [对应原照](rust-line-cool-photo-collage/mist-slope/source-photo.jpg) · [本次实际使用的完整提示词](rust-line-cool-photo-collage/mist-slope/poster-prompt.txt)
+
+### 雾岸足迹
+
+![雾岸足迹](rust-line-cool-photo-collage/mist-shore.webp)
+
+上部保留柱状岩壁和雾中飞鸟，下部取黑沙岸上的背影、脚印和两座远处海蚀柱。原照黄外套压为浅灰褐。 [对应原照](rust-line-cool-photo-collage/mist-shore/source-photo.jpg) · [本次实际使用的完整提示词](rust-line-cool-photo-collage/mist-shore/poster-prompt.txt)
+
+### 离地一刻
+
+![离地一刻](rust-line-cool-photo-collage/liftoff.webp)
+
+上部保留枝叶间的箭体，下部取发射台、尾焰与向右散开的烟羽。一笔赭红线串起两组低饱和影像。 [对应原照](rust-line-cool-photo-collage/liftoff/source-photo.jpg) · [本次实际使用的完整提示词](rust-line-cool-photo-collage/liftoff/poster-prompt.txt)
+
+## 58. 朱红青蓝错版叠印
+
+[画风通用提示词](../references/styles/vermilion-cyan-misregistered-overprint.md)。三张 3:4 海报均为上下等高。下半在暖白纸上错印朱红和青蓝，两色分别进入主体内部的排线和墨面，局部叠成深紫褐。每张均附整图提示词及实际生成记录。
+
+### 够一片秋叶
+
+![够一片秋叶](vermilion-cyan-misregistered-overprint/leaf-reach.webp)
+
+橘猫伸爪够落叶，叶与爪尖保留间隙。下半以朱红和青蓝分印虎斑、颈胸和瓦弧。 [对应原照](vermilion-cyan-misregistered-overprint/leaf-reach/source-photo.jpg) · [可直接复制的整图提示词](vermilion-cyan-misregistered-overprint/leaf-reach/poster-prompt.txt) · [实际生成指令与印刷参考](vermilion-cyan-misregistered-overprint/leaf-reach/generation-record.md)
+
+### 午后两色
+
+![午后两色](vermilion-cyan-misregistered-overprint/afternoon-print.webp)
+
+冰咖啡、切片蛋糕和花枝偏左排列。青蓝进入杯体、冰块和夹层，咖啡层保留局部深紫褐叠墨。 [对应原照](vermilion-cyan-misregistered-overprint/afternoon-print/source-photo.jpg) · [可直接复制的整图提示词](vermilion-cyan-misregistered-overprint/afternoon-print/poster-prompt.txt) · [实际生成指令与印刷参考](vermilion-cyan-misregistered-overprint/afternoon-print/generation-record.md)
+
+### 林间圆塔
+
+![林间圆塔](vermilion-cyan-misregistered-overprint/round-tower.webp)
+
+保留圆塔竖肋、底部开口和右侧斜梯。塔身与梯梁内部都有可辨的红青单印与错位。 [对应原照](vermilion-cyan-misregistered-overprint/round-tower/source-photo.jpg) · [可直接复制的整图提示词](vermilion-cyan-misregistered-overprint/round-tower/poster-prompt.txt) · [实际生成指令与印刷参考](vermilion-cyan-misregistered-overprint/round-tower/generation-record.md)
+
+## 59. 韩系亮色断线插画
+
+[画风通用提示词](../references/styles/korean-bright-broken-line-illustration.md)。三张 3:4 海报均为上下等高，中线直接相接。上半保留真实摄影，下半用同源亮色底、开放黑线和短手写标题转译原照。
+
+### 圆顶散步
+
+![圆顶散步](korean-bright-broken-line-illustration/city-domes.webp)
+
+上半保留两座玻璃穹顶和远处尖塔，向左延展广场。下半以杏黄色铺底，用开放黑线提炼穹顶的三角骨架，手写标题错落在小穹顶旁。 [对应原照](korean-bright-broken-line-illustration/city-domes/source-photo.jpg) · [可直接复制的整图提示词](korean-bright-broken-line-illustration/city-domes/poster-prompt.txt) · [实际生成指令与原尺寸扩景参考](korean-bright-broken-line-illustration/city-domes/generation-record.md)
+
+### 山下白屋
+
+![山下白屋](korean-bright-broken-line-illustration/beyond-the-grass.webp)
+
+上半保留背影、白屋与雾中山谷，向两侧延展山坡和草地。下半以暖杏橙为底，简化吹向左侧的长发和毛衣纹样，保留人物与白屋的尺度差。 [对应原照](korean-bright-broken-line-illustration/beyond-the-grass/source-photo.jpg) · [可直接复制的整图提示词](korean-bright-broken-line-illustration/beyond-the-grass/poster-prompt.txt) · [实际生成指令与原尺寸扩景参考](korean-bright-broken-line-illustration/beyond-the-grass/generation-record.md)
+
+### 湖水转弯
+
+![湖水转弯](korean-bright-broken-line-illustration/where-the-lake-bends.webp)
+
+上半保留环抱湖盆的山壁和向右下延伸的溪流。下半用浅薄荷色把湖面和溪流连成一块，黑色断线点出山脊与水口。 [对应原照](korean-bright-broken-line-illustration/where-the-lake-bends/source-photo.jpg) · [可直接复制的整图提示词](korean-bright-broken-line-illustration/where-the-lake-bends/poster-prompt.txt) · [实际生成指令与原尺寸扩景参考](korean-bright-broken-line-illustration/where-the-lake-bends/generation-record.md)
+
+## 60. 暖光沉成冷雾的光谱档案
+
+[画风通用提示词](../references/styles/light-cooling-spectral-haze.md)。上半保留真实摄影，下半将同源主体化为上暖下冷的一团柔焦光雾，以极细轨道和点线排成光谱档案。
+
+### 风筝余晖
+
+![风筝余晖](light-cooling-spectral-haze/kite-at-dusk.webp)
+
+上半保留两位奔跑者、两只风筝和各自的长尾。下半只取浅色风筝，让淡金光从风筝头沿长尾沉到墨青。 [对应原照](light-cooling-spectral-haze/kite-at-dusk/source-photo.jpg) · [可直接复制的整图提示词](light-cooling-spectral-haze/kite-at-dusk/poster-prompt.txt) · [实际生成指令与参考](light-cooling-spectral-haze/kite-at-dusk/generation-record.md)
+
+### 深水金舟
+
+![深水金舟](light-cooling-spectral-haze/kayak-in-dark-water.webp)
+
+上半保留完整艇身、两位划桨者和两支桨，左右接续深水与水草。下半以狭长艇形承接淡金到墨青的过渡。 [对应原照](light-cooling-spectral-haze/kayak-in-dark-water/source-photo.jpg) · [可直接复制的整图提示词](light-cooling-spectral-haze/kayak-in-dark-water/poster-prompt.txt) · [实际生成指令与参考](light-cooling-spectral-haze/kayak-in-dark-water/generation-record.md)
+
+### 雪谷飞羽
+
+![雪谷飞羽](light-cooling-spectral-haze/wings-in-snow.webp)
+
+上半保留飞鸟张翼和雾中雪谷，向两侧延展雪坡。下半只提取一翼上挑、一翼横展的大形，让淡金光从扬起的翼内沉到深蓝灰。 [对应原照](light-cooling-spectral-haze/wings-in-snow/source-photo.jpg) · [可直接复制的整图提示词](light-cooling-spectral-haze/wings-in-snow/poster-prompt.txt) · [实际生成指令与参考](light-cooling-spectral-haze/wings-in-snow/generation-record.md)
+
+## 61. 橡胶印章旅行记录海报
+
+[画风通用提示词](../references/styles/rubber-stamp-travel-record.md)。上半保留原始摄影，下半把同一场景刻成独立印组，四周留连续纸白。三张分别展示主章配小圆戳、无框刻印配横签、圆角双线框章。
+
+### 迎风而行
+
+![迎风而行](rubber-stamp-travel-record/windward-path.webp)
+
+左侧圆角主章收录迎风背影和草坡，右上小圆戳只用草纹，右下小字平衡纸白。 [对应原照](rubber-stamp-travel-record/windward-path/source-photo.jpg) · [可直接复制的整图提示词](rubber-stamp-travel-record/windward-path/poster-prompt.txt) · [实际生成指令与参考](rubber-stamp-travel-record/windward-path/generation-record.md)
+
+### 潮线上的树桩
+
+![潮线上的树桩](rubber-stamp-travel-record/tidewood.webp)
+
+以无外框刻印保留树桩、远处孤岩和少量浪线，中间横签只写 BETWEEN TIDES。 [对应原照](rubber-stamp-travel-record/tidewood/source-photo.jpg) · [可直接复制的整图提示词](rubber-stamp-travel-record/tidewood/poster-prompt.txt) · [实际生成指令与参考](rubber-stamp-travel-record/tidewood/generation-record.md)
+
+### 树荫下的两把椅子
+
+![树荫下的两把椅子](rubber-stamp-travel-record/two-seats-in-the-shade.webp)
+
+把两把编织椅收入独立圆角双线框章，简化枝叶和碎石小径，章内外均保留连续纸白。 [对应原照](rubber-stamp-travel-record/two-seats-in-the-shade/source-photo.jpg) · [可直接复制的整图提示词](rubber-stamp-travel-record/two-seats-in-the-shade/poster-prompt.txt) · [实际生成指令与参考](rubber-stamp-travel-record/two-seats-in-the-shade/generation-record.md)
+
+## 62. 高留白霓虹雾化几何微缩
+
+[画风通用提示词](../references/styles/neon-mist-geometric-miniature.md)。三张 3:4 海报均上下等高。下半以连续冷蓝空场、斜向荧光雾带和少量几何标记转译同源主体。
+
+### 窗台上的猫与影
+
+![窗台上的猫与影](neon-mist-geometric-miniature/cat-and-shadow.webp)
+
+上半保留窗台上的橘猫和墙影，向左延展墙面。下半用斜向荧光雾带连接右侧的留空猫形与左侧较淡的蓝紫墙影。 [对应原照](neon-mist-geometric-miniature/cat-and-shadow/source-photo.jpg) · [可直接复制的整图提示词](neon-mist-geometric-miniature/cat-and-shadow/poster-prompt.txt) · [实际生成指令与原尺寸扩景参考](neon-mist-geometric-miniature/cat-and-shadow/generation-record.md)
+
+### 崖下小帆
+
+![崖下小帆](neon-mist-geometric-miniature/sail-below-the-cliffs.webp)
+
+上半保留原照中的帆船与峭壁，向两侧延展海湾。下半以稀疏线段提示桅杆和船身，斜向雾带通向远处的崖岸标记。 [对应原照](neon-mist-geometric-miniature/sail-below-the-cliffs/source-photo.jpg) · [可直接复制的整图提示词](neon-mist-geometric-miniature/sail-below-the-cliffs/poster-prompt.txt) · [实际生成指令与原尺寸扩景参考](neon-mist-geometric-miniature/sail-below-the-cliffs/generation-record.md)
+
+### 谷底小径
+
+![谷底小径](neon-mist-geometric-miniature/valley-path.webp)
+
+上半保留弯路、草坡与秋树。下半把谷底小路转为 S 形荧光雾带，用开口坡线和缩小的色块提示地形与远处树丛。 [对应原照](neon-mist-geometric-miniature/valley-path/source-photo.jpg) · [可直接复制的整图提示词](neon-mist-geometric-miniature/valley-path/poster-prompt.txt) · [实际生成指令与原尺寸扩景参考](neon-mist-geometric-miniature/valley-path/generation-record.md)
+
+## 63. 低饱和冷色横向色带噪点渐变
+
+[画风通用提示词](../references/styles/low-saturation-horizontal-signal-bands.md)。上半保留原照，下半将同源冷色组织为横向宽带和细彩噪。两张《山林暮色》来自同一原照，展示不同的色带分布。
+
+### 山林暮色（首版）
+
+![山林暮色（首版）](low-saturation-horizontal-signal-bands/dusk-embers.webp)
+
+露台篝火和暮光山脊保留在上半。下半将石板蓝灰和冷灰绿集中在中部，浅灰收在上下两缘。 [对应原照](low-saturation-horizontal-signal-bands/dusk-embers/source-photo.jpg) · [可直接复制的整图提示词](low-saturation-horizontal-signal-bands/dusk-embers/poster-prompt.txt) · [实际生成记录](low-saturation-horizontal-signal-bands/dusk-embers/generation-record.md)
+
+### 山林暮色（重测版）
+
+![山林暮色（重测版）](low-saturation-horizontal-signal-bands/dusk-embers-retest.webp)
+
+与首版使用同一原照，上半逐像素一致。下半扩大上方浅烟蓝灰色域，石板蓝灰向下沉入深松灰绿。 [对应原照](low-saturation-horizontal-signal-bands/dusk-embers-retest/source-photo.jpg) · [可直接复制的整图提示词](low-saturation-horizontal-signal-bands/dusk-embers-retest/poster-prompt.txt) · [实际生成记录](low-saturation-horizontal-signal-bands/dusk-embers-retest/generation-record.md)
+
+### 雪山色阶
+
+![雪山色阶](low-saturation-horizontal-signal-bands/snowline.webp)
+
+上半保留草地上的狗和雪峰。下半把冷粉蓝、雪白蓝灰、石板蓝灰和冷橄榄灰排成宽窄不一的横带。 [对应原照](low-saturation-horizontal-signal-bands/snowline/source-photo.jpg) · [可直接复制的整图提示词](low-saturation-horizontal-signal-bands/snowline/poster-prompt.txt) · [实际生成记录](low-saturation-horizontal-signal-bands/snowline/generation-record.md)
+
+## 64. 米白留白电影片尾
+
+[画风通用提示词](../references/styles/ivory-film-end-credits.md)。上半保留原照，下半在暖米白留白中嵌入一幅同源摄影。三张均为提亮摄影窗后的重测版，小窗里可辨主体轮廓和背景，保留疏排中英小字与一条浅灰引导线。
+
+### 海湾余光
+
+![海湾余光](ivory-film-end-credits/after-the-bay.webp)
+
+半幅宽的静帧保留山脊、岸线和微小船灯。浅灰细线从影像右侧绕过。 [对应原照](ivory-film-end-credits/after-the-bay/source-photo.jpg) · [可直接复制的整图提示词](ivory-film-end-credits/after-the-bay/poster-prompt.txt) · [实际生成与修订记录](ivory-film-end-credits/after-the-bay/generation-record.md)
+
+### 灯火之外
+
+![灯火之外](ivory-film-end-credits/the-lights-beyond.webp)
+
+夜景静帧保留侧背头肩、衣袖与远处暖灯。一条细线从左侧绕开影像。 [对应原照](ivory-film-end-credits/the-lights-beyond/source-photo.jpg) · [可直接复制的整图提示词](ivory-film-end-credits/the-lights-beyond/poster-prompt.txt) · [实际生成与修订记录](ivory-film-end-credits/the-lights-beyond/generation-record.md)
+
+### 叶隙余光
+
+![叶隙余光](ivory-film-end-credits/through-the-courtyard.webp)
+
+庭院静帧提亮后能辨认天井开口、枝干和墙面叶影，周围保留暖米白留白。 [对应原照](ivory-film-end-credits/through-the-courtyard/source-photo.jpg) · [可直接复制的整图提示词](ivory-film-end-credits/through-the-courtyard/poster-prompt.txt) · [实际生成与修订记录](ivory-film-end-credits/through-the-courtyard/generation-record.md)
+
+## 65. 砂质错位柔光字
+
+[画风通用提示词](../references/styles/sand-grain-offset-glow-type.md)。三张均为 3:4 竖版，上下严格等高。下半保留统一砂粒、单条清晰摄影窄带和柔光拖影主字，渐变逐张从原照取色或用对比色衬托主体。
+
+### 静阶
+
+![静阶](sand-grain-offset-glow-type/quiet-ascent.webp)
+
+从原照的失焦绿叶和灰绿玻璃提取雾橄榄渐变，保留琥珀木扶手转折和相邻踏步。 [对应原照](sand-grain-offset-glow-type/quiet-ascent/source-photo.jpg) · [可直接复制的整图提示词](sand-grain-offset-glow-type/quiet-ascent/poster-prompt.txt) · [实际生成记录](sand-grain-offset-glow-type/quiet-ascent/generation-record.md)
+
+### 窗边凝望
+
+![窗边凝望](sand-grain-offset-glow-type/window-gaze.webp)
+
+用浅灰紫至烟紫与三花猫的赭橙毛色形成冷暖对比，清晰窄带保留向左凝望的眼鼻。 [对应原照](sand-grain-offset-glow-type/window-gaze/source-photo.jpg) · [可直接复制的整图提示词](sand-grain-offset-glow-type/window-gaze/poster-prompt.txt) · [实际生成记录](sand-grain-offset-glow-type/window-gaze/generation-record.md)
+
+### 潮线余光
+
+![潮线余光](sand-grain-offset-glow-type/tidal-afterlight.webp)
+
+从海面与雾气取灰青、灰松绿，保留右侧琥珀色逆光。清晰窄带留住独行人、潮线和脚下倒影。 [对应原照](sand-grain-offset-glow-type/tidal-afterlight/source-photo.jpg) · [可直接复制的整图提示词](sand-grain-offset-glow-type/tidal-afterlight/poster-prompt.txt) · [实际生成记录](sand-grain-offset-glow-type/tidal-afterlight/generation-record.md)
+
+## 66. 影子里的另一个自己
+
+[画风通用提示词](../references/styles/shadow-studies-another-self.md)。三张均为 3:4 竖版，上下各半。下半以暖米白石膏面、左下实体、向右上延伸的连续炭灰投影和固定英文标题组成，投影末端逐图变化。
+
+### 心中有翼
+
+![心中有翼](shadow-studies-another-self/flight-within.webp)
+
+上半保留双鹤与月亮。下半让收翅站立的沙丘鹤投出一道展翅飞行的影子。 [对应原照](shadow-studies-another-self/flight-within/source-photo.jpg) · [可直接复制的整图提示词](shadow-studies-another-self/flight-within/poster-prompt.txt) · [实际生成记录](shadow-studies-another-self/flight-within/generation-record.md)
+
+### 枝头梦
+
+![枝头梦](shadow-studies-another-self/the-climb-within.webp)
+
+伏卧托腮的小熊猫向右上投出伸爪攀爬的影子，短枝只在剪影中出现。 [对应原照](shadow-studies-another-self/the-climb-within/source-photo.jpg) · [可直接复制的整图提示词](shadow-studies-another-self/the-climb-within/poster-prompt.txt) · [实际生成记录](shadow-studies-another-self/the-climb-within/generation-record.md)
+
+### 静有心跳
+
+![静有心跳](shadow-studies-another-self/stillness-has-a-heartbeat.webp)
+
+上半用两侧留白保全石像。下半从苔藓石像底部连出一道低头合掌的人影。 [对应原照](shadow-studies-another-self/stillness-has-a-heartbeat/source-photo.jpg) · [可直接复制的整图提示词](shadow-studies-another-self/stillness-has-a-heartbeat/poster-prompt.txt) · [实际生成记录](shadow-studies-another-self/stillness-has-a-heartbeat/generation-record.md)
+
+## 67. 蓝色层带颗粒叙事
+
+[画风通用提示词](../references/styles/blue-banded-grain-narrative.md)。三张均为 3:4 竖版，上下各半，无字。下半用蓝绿横向色层、连续深色轮廓和局部丝网颗粒概括原照，暖色只用来强调关键细节。
+
+### 穿过蓝谷
+
+![穿过蓝谷](blue-banded-grain-narrative/across-the-blue-valley.webp)
+
+四层蓝绿色块重构雪山和谷地，保留牵驼人、骆驼和连接二者的绳索。赭橙集中在长衣与驼背一小处。 [对应原照](blue-banded-grain-narrative/across-the-blue-valley/source-photo.jpg) · [可直接复制的整图提示词](blue-banded-grain-narrative/across-the-blue-valley/poster-prompt.txt) · [实际生成记录](blue-banded-grain-narrative/across-the-blue-valley/generation-record.md)
+
+### 穿过林间亮带
+
+![穿过林间亮带](blue-banded-grain-narrative/bear-in-the-glade.webp)
+
+用稀疏树干和四层蓝绿色块重构林地，保留向右穿过亮带的棕熊，少量暖色留在熊脸和草间。 [对应原照](blue-banded-grain-narrative/bear-in-the-glade/source-photo.jpg) · [可直接复制的整图提示词](blue-banded-grain-narrative/bear-in-the-glade/poster-prompt.txt) · [实际生成记录](blue-banded-grain-narrative/bear-in-the-glade/generation-record.md)
+
+### 蓝色庭院
+
+![蓝色庭院](blue-banded-grain-narrative/courtyard-in-blue.webp)
+
+低屋檐、柴龛与围合石座用平涂色块概括，赭橙火盆成为庭院的焦点。 [对应原照](blue-banded-grain-narrative/courtyard-in-blue/source-photo.jpg) · [可直接复制的整图提示词](blue-banded-grain-narrative/courtyard-in-blue/poster-prompt.txt) · [实际生成记录](blue-banded-grain-narrative/courtyard-in-blue/generation-record.md)
+
+## 68. 冷雾微距九宫格
+
+[画风通用提示词](../references/styles/cool-haze-macro-grid.md)。三张均为 3:4 竖版，上下严格等高。下半在宽阔纯黑留空内居中排列九个同源正方形摄影片段，横竖格缝等宽。
+
+### 云隙余光
+
+![云隙余光](cool-haze-macro-grid/last-light-on-the-ridge.webp)
+
+九格取低云、帽檐、马耳、缰绳与草梢等局部，蓝紫柔焦里留少量琥珀余光。 [对应原照](cool-haze-macro-grid/last-light-on-the-ridge/source-photo.jpg) · [可直接复制的整图提示词](cool-haze-macro-grid/last-light-on-the-ridge/poster-prompt.txt) · [实际生成记录](cool-haze-macro-grid/last-light-on-the-ridge/generation-record.md)
+
+### 灯影入夜
+
+![灯影入夜](cool-haze-macro-grid/lanterns-at-blue-hour.webp)
+
+上半向两侧延展庭院。下半从同源灯纸、吊线、背影、旧墙和石径提取九个冷青蓝近景。 [对应原照](cool-haze-macro-grid/lanterns-at-blue-hour/source-photo.jpg) · [可直接复制的整图提示词](cool-haze-macro-grid/lanterns-at-blue-hour/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](cool-haze-macro-grid/lanterns-at-blue-hour/generation-record.md)
+
+### 斑马线余光
+
+![斑马线余光](cool-haze-macro-grid/crosswalk-afterglow.webp)
+
+黄车车顶、斑马线、井盖、窗角和行人长影化为九个冷蓝灰紫片段，局部保留街口的琥珀反光。 [对应原照](cool-haze-macro-grid/crosswalk-afterglow/source-photo.jpg) · [可直接复制的整图提示词](cool-haze-macro-grid/crosswalk-afterglow/poster-prompt.txt) · [实际生成记录](cool-haze-macro-grid/crosswalk-afterglow/generation-record.md)
+
+## 69. 荧光双色流线剪影
+
+[画风通用提示词](../references/styles/fluorescent-duotone-flow-silhouette.md)。三张均为 3:4 竖版，上下严格等高。下半用渐尖白弧和少量酸性荧光黄绿概括空心轮廓，底部仅排两行小字。
+
+### 向光
+
+![向光](fluorescent-duotone-flow-silhouette/magnolia-toward-the-light.webp)
+
+渐尖的白色长弧保留两朵白玉兰的开合与枝条走向，荧光黄绿落在枝梢和花梗转折处。 [对应原照](fluorescent-duotone-flow-silhouette/magnolia-toward-the-light/source-photo.jpg) · [可直接复制的整图提示词](fluorescent-duotone-flow-silhouette/magnolia-toward-the-light/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](fluorescent-duotone-flow-silhouette/magnolia-toward-the-light/generation-record.md)
+
+### 沿潮而行
+
+![沿潮而行](fluorescent-duotone-flow-silhouette/coastal-drive.webp)
+
+白弧勾勒跑车的车顶、圆灯和轮拱，荧光黄绿点在尾翼、侧裙和前盖，车窗与车身内部留黑。 [对应原照](fluorescent-duotone-flow-silhouette/coastal-drive/source-photo.jpg) · [可直接复制的整图提示词](fluorescent-duotone-flow-silhouette/coastal-drive/poster-prompt.txt) · [实际生成记录](fluorescent-duotone-flow-silhouette/coastal-drive/generation-record.md)
+
+### 起浪
+
+![起浪](fluorescent-duotone-flow-silhouette/rising-in-waves.webp)
+
+建筑的三道波浪立面提炼成连续渐尖的白弧，少量黄绿点亮转折，黑底留出开阔空间。 [对应原照](fluorescent-duotone-flow-silhouette/rising-in-waves/source-photo.jpg) · [可直接复制的整图提示词](fluorescent-duotone-flow-silhouette/rising-in-waves/poster-prompt.txt) · [实际生成、修订记录与原尺寸参考](fluorescent-duotone-flow-silhouette/rising-in-waves/generation-record.md)
+
+## 70. 淡色宣纸半透叠印
+
+[画风通用提示词](../references/styles/pale-xuan-translucent-overprint.md)。三张均为 3:4 竖版，上下严格等高。下半以浅灰与米棕的半透大形在米白宣纸上叠印，右上和中下各排一处小字。
+
+### 兽首器影
+
+![兽首器影](pale-xuan-translucent-overprint/vessel-in-soft-impressions.webp)
+
+浅灰与米棕叠出外撇器口、朝右的兽首、鼓腹和高足，器纹与金属反光隐去。 [对应原照](pale-xuan-translucent-overprint/vessel-in-soft-impressions/source-photo.jpg) · [可直接复制的整图提示词](pale-xuan-translucent-overprint/vessel-in-soft-impressions/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](pale-xuan-translucent-overprint/vessel-in-soft-impressions/generation-record.md)
+
+### 盆中留白
+
+![盆中留白](pale-xuan-translucent-overprint/bonsai-in-soft-impressions.webp)
+
+树冠化为几团浅灰淡影，米棕弯干与浅盆在接合处半透相叠，四周保留米白纸面。 [对应原照](pale-xuan-translucent-overprint/bonsai-in-soft-impressions/source-photo.jpg) · [可直接复制的整图提示词](pale-xuan-translucent-overprint/bonsai-in-soft-impressions/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](pale-xuan-translucent-overprint/bonsai-in-soft-impressions/generation-record.md)
+
+### 古铜面影
+
+![古铜面影](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions.webp)
+
+浅灰与米棕半透叠合，保留高额、向外张开的双耳和尖收长颈，省去五官与铜锈。 [对应原照](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions/source-photo.jpg) · [可直接复制的整图提示词](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions/generation-record.md)
