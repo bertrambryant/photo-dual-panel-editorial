@@ -2,7 +2,7 @@
 
 把一张照片做成一张 **3:4 竖版编辑海报**。常见版式上半保留原照，下半用纸模、版画、光栅、字形蒙版等方式重构同一画面。也有把原照融进画框或实体相纸的连续单幅版式。
 
-**70 个画风 · 215 张示例预览 · 每张图一段完整提示词**
+**74 个画风 · 227 张示例预览 · 每张图一段完整提示词**
 
 [下载 ZIP](https://github.com/bertrambryant/photo-dual-panel-editorial/archive/refs/heads/main.zip) · [查看画风选单](references/styles.md#固定映射) · [浏览全部作品](examples/README.md) · [安装到 Codex](#安装到-codex)
 
@@ -13,7 +13,7 @@
 | <a href="examples/isometric-miniature/harbor-spire.webp"><img src="examples/isometric-miniature/harbor-spire.webp" width="216" alt="Harbor Spire，上半为水岸尖塔原照，下半为同一座建筑的等距纸模"></a> | <a href="examples/experimental-type-photo-mask/meet.webp"><img src="examples/experimental-type-photo-mask/meet.webp" width="216" alt="MEET，秋林嵌入巨型字母，人物的手和鹿鼻穿过字缝"></a> | <a href="examples/in-scene-instant-photo/window-light.webp"><img src="examples/in-scene-instant-photo/window-light.webp" width="216" alt="Window Light，黄昏车厢内的手持相纸重现车窗金光"></a> |
 | [Harbor Spire 提示词](examples/isometric-miniature/harbor-spire/harbor-spire-prompt.md) | [MEET 提示词](examples/experimental-type-photo-mask/meet/meet-prompt.md) | [Window Light 提示词](examples/in-scene-instant-photo/window-light-prompt.txt) |
 
-第 54–70 项新增 17 种画风与 51 张示例，包括「橡胶印章旅行记录海报」「冷雾微距九宫格」「荧光双色流线剪影」和「淡色宣纸半透叠印」。[从第 54 项开始浏览新增示例和整图提示词](examples/README.md#54-霓虹海岸游戏主视觉)。
+第 71–74 项新增四种画风与 12 张示例，包括「冷光轮廓显影」「象牙白丝网几何重构」「图文一体字标」和「暗室里唯一的一块光」。[从第 71 项开始浏览新增示例和整图提示词](examples/README.md#71-冷光轮廓显影)。
 
 ## 按照片题材选风格
 

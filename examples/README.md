@@ -1323,3 +1323,91 @@
 ![古铜面影](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions.webp)
 
 浅灰与米棕半透叠合，保留高额、向外张开的双耳和尖收长颈，省去五官与铜锈。 [对应原照](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions/source-photo.jpg) · [可直接复制的整图提示词](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](pale-xuan-translucent-overprint/bronze-face-in-soft-impressions/generation-record.md)
+
+## 71. 冷光轮廓显影
+
+[画风通用提示词](../references/styles/cold-glow-botanical-exposure.md)。三张均为 3:4 竖版，上下严格等高。上半保留无字原照，下半按照片主体的轮廓与结构关系做半透明冷光显影。英文文案取自各张照片，右下保留暗底留白。
+
+### 曲生微光
+
+![曲生微光](cold-glow-botanical-exposure/growth-bends.webp)
+
+左上回环与下段椭圆负形保留在银灰冷光里，右伸枝梢留一点琥珀黄。 [对应原照](cold-glow-botanical-exposure/growth-bends/source-photo.jpg) · [可直接复制的整图提示词](cold-glow-botanical-exposure/growth-bends/poster-prompt.txt) · [实际生成记录与原尺寸参考](cold-glow-botanical-exposure/growth-bends/generation-record.md)
+
+### 石间微光
+
+![石间微光](cold-glow-botanical-exposure/crystal-bloom.webp)
+
+淡紫和冰蓝花冠保留在晶簇前方，晶尖化为一小片琥珀光，苔藓和岩面融入暗底。 [对应原照](cold-glow-botanical-exposure/crystal-bloom/source-photo.jpg) · [可直接复制的整图提示词](cold-glow-botanical-exposure/crystal-bloom/poster-prompt.txt) · [实际生成记录与原尺寸参考](cold-glow-botanical-exposure/crystal-bloom/generation-record.md)
+
+### 檐下微光
+
+![檐下微光](cold-glow-botanical-exposure/eaves-in-glow.webp)
+
+两层瓦檐、两条脊兽和檐尖悬铃保留高低与连接关系，在深冷底上化为银蓝薄光。 [对应原照](cold-glow-botanical-exposure/eaves-in-glow/source-photo.jpg) · [可直接复制的整图提示词](cold-glow-botanical-exposure/eaves-in-glow/poster-prompt.txt) · [实际生成记录与原尺寸参考](cold-glow-botanical-exposure/eaves-in-glow/generation-record.md)
+
+## 72. 象牙白丝网几何重构
+
+[画风通用提示词](../references/styles/ivory-screenprint-geometric-reconstruction.md)。三张均为 3:4 竖版，上下严格等高。上半保留原照，下半用同源丝网墨色在暖象牙白纸上重组主体结构。局部几何形越出原轮廓，微字、编号和色卡沿留白排布。
+
+### 青瓷与莲
+
+![青瓷与莲](ivory-screenprint-geometric-reconstruction/celadon-and-lotus.webp)
+
+断开的碗口椭圆与斜贯块面的莲梗交叠，青釉色弧面越出碗体，莲蓬孔洞保留识别度。 [对应原照](ivory-screenprint-geometric-reconstruction/celadon-and-lotus/source-photo.jpg) · [可直接复制的整图提示词](ivory-screenprint-geometric-reconstruction/celadon-and-lotus/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](ivory-screenprint-geometric-reconstruction/celadon-and-lotus/generation-record.md)
+
+### 折叠庭院
+
+![折叠庭院](ivory-screenprint-geometric-reconstruction/folded-courtyard.webp)
+
+中央 U 形天光留作纸白，烟灰与铜棕切面重组两翼，开放菱形呼应原照的斜交桁架。 [对应原照](ivory-screenprint-geometric-reconstruction/folded-courtyard/source-photo.jpg) · [可直接复制的整图提示词](ivory-screenprint-geometric-reconstruction/folded-courtyard/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](ivory-screenprint-geometric-reconstruction/folded-courtyard/generation-record.md)
+
+### 仰角装甲
+
+![仰角装甲](ivory-screenprint-geometric-reconstruction/armor-at-an-angle.webp)
+
+头盔额角化为长斜楔，群青、朱红与暖黄切面重组肩胸，原照色彩用于纸面墨层与色卡。 [对应原照](ivory-screenprint-geometric-reconstruction/armor-at-an-angle/source-photo.jpg) · [可直接复制的整图提示词](ivory-screenprint-geometric-reconstruction/armor-at-an-angle/poster-prompt.txt) · [实际生成与合成记录](ivory-screenprint-geometric-reconstruction/armor-at-an-angle/generation-record.md)
+
+## 73. 图文一体字标
+
+[画风通用提示词](../references/styles/subject-integrated-wordmark.md)。三张均为 3:4 竖版，上下严格等高。上半保留原照，下半将同一照片的主体轮廓与可辨的空间关系写进定制字形，以克制的点色和微字组织层级。
+
+### FOLD
+
+![FOLD](subject-integrated-wordmark/fold.webp)
+
+斜屋面连入 L 与 D，赭铜折面与细肋让人认出卷檐，入口内的小人给出尺度。 [对应原照](subject-integrated-wordmark/fold/source-photo.jpg) · [可直接复制的整图提示词](subject-integrated-wordmark/fold/poster-prompt.txt) · [实际生成与合成记录](subject-integrated-wordmark/fold/generation-record.md)
+
+### APEX
+
+![APEX](subject-integrated-wordmark/apex.webp)
+
+尾翼和后窗与 P、E 共用结构，E 的红色中横对应尾灯，两条细线顺着字形向外打开，呼应山路。 [对应原照](subject-integrated-wordmark/apex/source-photo.jpg) · [可直接复制的整图提示词](subject-integrated-wordmark/apex/poster-prompt.txt) · [实际生成与合成记录](subject-integrated-wordmark/apex/generation-record.md)
+
+### TERRACE
+
+![TERRACE](subject-integrated-wordmark/terrace.webp)
+
+双 R 连出错层田埂，一小片雾蓝为水面；保留人影和倒影的上下关系。 [对应原照](subject-integrated-wordmark/terrace/source-photo.jpg) · [可直接复制的整图提示词](subject-integrated-wordmark/terrace/poster-prompt.txt) · [实际生成记录与原尺寸扩景参考](subject-integrated-wordmark/terrace/generation-record.md)
+
+## 74. 暗室里唯一的一块光
+
+[画风通用提示词](../references/styles/only-light-in-dark-room.md)。三张均为 3:4 竖版，上下等高。下半用唯一的冷光矩形、宽淡的柔焦外晕和疏排白十字组织黑场，保留主体的轮廓与姿态。
+
+### ASCENT
+
+![ASCENT](only-light-in-dark-room/ascent.webp)
+
+冷青光沿扶手和踏步边缘晕开，保留斜向上升的结构。 [对应原照](only-light-in-dark-room/ascent/source-photo.jpg) · [可直接复制的整图提示词](only-light-in-dark-room/ascent/poster-prompt.txt) · [实际生成记录与原尺寸参考](only-light-in-dark-room/ascent/generation-record.md)
+
+### GATHER
+
+![GATHER](only-light-in-dark-room/gather.webp)
+
+冰青光包住发缘和袖口，橙色花束在柔焦里依然可辨。 [对应原照](only-light-in-dark-room/gather/source-photo.jpg) · [可直接复制的整图提示词](only-light-in-dark-room/gather/poster-prompt.txt) · [实际生成记录与原尺寸参考](only-light-in-dark-room/gather/generation-record.md)
+
+### APEX
+
+![APEX](only-light-in-dark-room/apex.webp)
+
+冰蓝反光掠过尾翼与后轮，车身主体沉在黑场中。 [对应原照](only-light-in-dark-room/apex/source-photo.jpg) · [可直接复制的整图提示词](only-light-in-dark-room/apex/poster-prompt.txt) · [实际生成记录与原尺寸参考](only-light-in-dark-room/apex/generation-record.md)
