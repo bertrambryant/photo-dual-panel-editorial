@@ -8,9 +8,9 @@
 
 ## 宣传短片
 
-<a href="https://www.bianergou.com/dual-register-case#project-film"><img src="media/promo-20261207-cover.jpg" width="240" alt="观看照片双区风格海报宣传短片" /></a>
+https://github.com/user-attachments/assets/30ef9abd-548c-40ae-a67c-2f79bdc92dd9
 
-[在线观看](https://www.bianergou.com/dual-register-case#project-film) · [下载原版 MP4](https://github.com/bertrambryant/photo-dual-panel-editorial/releases/download/promo-20261207/photo-dual-panel-promo-20261207.mp4) · 78 秒竖屏
+78 秒横版
 
 ## 作品预览
 
