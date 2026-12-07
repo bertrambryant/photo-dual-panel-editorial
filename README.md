@@ -6,6 +6,12 @@
 
 [下载 ZIP](https://github.com/bertrambryant/photo-dual-panel-editorial/archive/refs/heads/main.zip) · [查看画风选单](references/styles.md#固定映射) · [浏览全部作品](examples/README.md) · [安装到 Codex](#安装到-codex)
 
+## 宣传短片
+
+<a href="https://www.bianergou.com/dual-register-case#project-film"><img src="media/promo-20261207-cover.jpg" width="240" alt="观看照片双区风格海报宣传短片" /></a>
+
+[在线观看](https://www.bianergou.com/dual-register-case#project-film) · [下载原版 MP4](https://github.com/bertrambryant/photo-dual-panel-editorial/releases/download/promo-20261207/photo-dual-panel-promo-20261207.mp4) · 78 秒竖屏
+
 ## 作品预览
 
 | 等距微缩纸模 | 实验字形摄影蒙版 | 场景中的拍立得 |
